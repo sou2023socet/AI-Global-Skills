@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "description": "Authoritative ordered index of active canonical capabilities.",
-  "skillCount": 125,
-  "sourceSkillCount": 144,
+  "skillCount": 135,
+  "sourceSkillCount": 154,
   "skills": [
     {
       "id": "advanced-inputs-and-data-formatting",
@@ -850,6 +850,72 @@
       "path": "skills/Skill - 071 - Unit Test Engineering/SKILL.md"
     },
     {
+      "id": "skill-frontend-ui-quality-testing",
+      "name": "Skill - 269 - Frontend UI Quality Testing",
+      "lifecycleGroup": "testing",
+      "executionOrder": 50,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 269 - Frontend UI Quality Testing/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-screen-route-discovery",
+      "name": "Skill - 270 - Frontend Screen Route Discovery",
+      "lifecycleGroup": "testing",
+      "executionOrder": 50,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "authored",
+      "path": "skills/Skill - 270 - Frontend Screen Route Discovery/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-test-case-generation",
+      "name": "Skill - 271 - Frontend Test Case Generation",
+      "lifecycleGroup": "testing",
+      "executionOrder": 50,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "authored",
+      "path": "skills/Skill - 271 - Frontend Test Case Generation/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-responsive-device-testing",
+      "name": "Skill - 273 - Frontend Responsive Device Testing",
+      "lifecycleGroup": "testing",
+      "executionOrder": 50,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 273 - Frontend Responsive Device Testing/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-functional-interaction-testing",
+      "name": "Skill - 274 - Frontend Functional Interaction Testing",
+      "lifecycleGroup": "testing",
+      "executionOrder": 50,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 274 - Frontend Functional Interaction Testing/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-runtime-stability-testing",
+      "name": "Skill - 277 - Frontend Runtime Stability Testing",
+      "lifecycleGroup": "testing",
+      "executionOrder": 50,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "authored",
+      "path": "skills/Skill - 277 - Frontend Runtime Stability Testing/SKILL.md"
+    },
+    {
       "id": "email-smtp-and-otp-authentication",
       "name": "Skill - 072 - Email Smtp And Otp Authentication",
       "lifecycleGroup": "security",
@@ -1000,6 +1066,39 @@
       "dependencies": [],
       "status": "implemented",
       "path": "skills/Skill - 083 - UI UX & Accessibility Tester/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-visual-regression-testing",
+      "name": "Skill - 272 - Frontend Visual Regression Testing",
+      "lifecycleGroup": "quality",
+      "executionOrder": 70,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "authored",
+      "path": "skills/Skill - 272 - Frontend Visual Regression Testing/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-accessibility-testing",
+      "name": "Skill - 276 - Frontend Accessibility Testing",
+      "lifecycleGroup": "quality",
+      "executionOrder": 70,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "authored",
+      "path": "skills/Skill - 276 - Frontend Accessibility Testing/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-regression-quality-reporting",
+      "name": "Skill - 278 - Frontend Regression Quality Reporting",
+      "lifecycleGroup": "quality",
+      "executionOrder": 70,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 278 - Frontend Regression Quality Reporting/SKILL.md"
     },
     {
       "id": "project-artifact-and-evidence-manager",
@@ -1548,6 +1647,17 @@
       "dependencies": [],
       "status": "implemented",
       "path": "skills/Skill - 124 - Workflow Failure & Recovery Manager/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-playwright-automation",
+      "name": "Skill - 275 - Frontend Playwright Automation",
+      "lifecycleGroup": "automation",
+      "executionOrder": 120,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "authored",
+      "path": "skills/Skill - 275 - Frontend Playwright Automation/SKILL.md"
     }
   ]
 }

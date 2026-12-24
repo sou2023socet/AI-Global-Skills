@@ -5457,6 +5457,393 @@
       "description": "Apply the source-derived Unit Test Engineering capability."
     },
     {
+      "id": "skill-frontend-ui-quality-testing",
+      "name": "Skill - 269 - Frontend UI Quality Testing",
+      "version": "1.2.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "testing",
+      "purpose": "A task-oriented frontend QA orchestrator that plans, executes, and reports browser-evidence-based UI testing.",
+      "description": "A task-oriented frontend QA orchestrator that plans, executes, and reports browser-evidence-based UI testing.",
+      "triggers": [
+        "task requires Frontend UI Quality Testing"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "AI-Global-Skills",
+          "path": "Pasted text #1.txt",
+          "reviewStatus": "unknown"
+        },
+        {
+          "repository": "TaigTodo-Angular",
+          "path": "docs/ui-qa/TAIGTODO_FRONTEND_UI_QA_REPORT.md",
+          "reviewStatus": "reviewed"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-frontend-ui-quality-testing"
+      ],
+      "executionOrder": 50,
+      "canonical": true,
+      "path": "skills/Skill - 269 - Frontend UI Quality Testing/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-screen-route-discovery",
+      "name": "Skill - 270 - Frontend Screen Route Discovery",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "authored",
+      "verification": {
+        "structural": "not-run",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "testing",
+      "purpose": "Discover frontend routes, screens, states, and unreachable UI coverage from source and browser evidence.",
+      "description": "Discover frontend routes, screens, states, and unreachable UI coverage from source and browser evidence.",
+      "triggers": [
+        "task requires Frontend Screen Route Discovery"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "AI-Global-Skills",
+          "path": "Pasted text #1.txt",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-frontend-screen-route-discovery"
+      ],
+      "executionOrder": 50,
+      "canonical": true,
+      "path": "skills/Skill - 270 - Frontend Screen Route Discovery/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-test-case-generation",
+      "name": "Skill - 271 - Frontend Test Case Generation",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "authored",
+      "verification": {
+        "structural": "not-run",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "testing",
+      "purpose": "Generate risk-based frontend test cases for interactions, forms, navigation, overlays, and responsive states.",
+      "description": "Generate risk-based frontend test cases for interactions, forms, navigation, overlays, and responsive states.",
+      "triggers": [
+        "task requires Frontend Test Case Generation"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "AI-Global-Skills",
+          "path": "Pasted text #1.txt",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-frontend-test-case-generation"
+      ],
+      "executionOrder": 50,
+      "canonical": true,
+      "path": "skills/Skill - 271 - Frontend Test Case Generation/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-responsive-device-testing",
+      "name": "Skill - 273 - Frontend Responsive Device Testing",
+      "version": "1.2.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "testing",
+      "purpose": "Test viewport presets, breakpoints, device emulation, overflow, touch targets, and responsive layout behavior.",
+      "description": "Test viewport presets, breakpoints, device emulation, overflow, touch targets, and responsive layout behavior.",
+      "triggers": [
+        "task requires Frontend Responsive Device Testing"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "AI-Global-Skills",
+          "path": "Pasted text #1.txt",
+          "reviewStatus": "unknown"
+        },
+        {
+          "repository": "TaigTodo-Angular",
+          "path": "docs/ui-qa/TAIGTODO_FRONTEND_UI_QA_REPORT.md",
+          "reviewStatus": "reviewed"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-frontend-responsive-device-testing"
+      ],
+      "executionOrder": 50,
+      "canonical": true,
+      "path": "skills/Skill - 273 - Frontend Responsive Device Testing/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-functional-interaction-testing",
+      "name": "Skill - 274 - Frontend Functional Interaction Testing",
+      "version": "1.2.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "testing",
+      "purpose": "Test frontend buttons, forms, navigation, overlays, dialogs, menus, workflows, and data states.",
+      "description": "Test frontend buttons, forms, navigation, overlays, dialogs, menus, workflows, and data states.",
+      "triggers": [
+        "task requires Frontend Functional Interaction Testing"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "AI-Global-Skills",
+          "path": "Pasted text #1.txt",
+          "reviewStatus": "unknown"
+        },
+        {
+          "repository": "TaigTodo-Angular",
+          "path": "docs/ui-qa/TAIGTODO_FRONTEND_UI_QA_REPORT.md",
+          "reviewStatus": "reviewed"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-frontend-functional-interaction-testing"
+      ],
+      "executionOrder": 50,
+      "canonical": true,
+      "path": "skills/Skill - 274 - Frontend Functional Interaction Testing/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-runtime-stability-testing",
+      "name": "Skill - 277 - Frontend Runtime Stability Testing",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "authored",
+      "verification": {
+        "structural": "not-run",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "testing",
+      "purpose": "Measure frontend runtime errors, loading states, performance, network failures, and memory stability.",
+      "description": "Measure frontend runtime errors, loading states, performance, network failures, and memory stability.",
+      "triggers": [
+        "task requires Frontend Runtime Stability Testing"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "AI-Global-Skills",
+          "path": "Pasted text #1.txt",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-frontend-runtime-stability-testing"
+      ],
+      "executionOrder": 50,
+      "canonical": true,
+      "path": "skills/Skill - 277 - Frontend Runtime Stability Testing/SKILL.md"
+    },
+    {
       "id": "email-smtp-and-otp-authentication",
       "name": "Skill - 072 - Email Smtp And Otp Authentication",
       "version": "1.0.0",
@@ -6450,6 +6837,197 @@
       "canonical": true,
       "path": "skills/Skill - 083 - UI UX & Accessibility Tester/SKILL.md",
       "description": "Execute the evidence-based candidate contract for UI/UX & Accessibility Tester."
+    },
+    {
+      "id": "skill-frontend-visual-regression-testing",
+      "name": "Skill - 272 - Frontend Visual Regression Testing",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "authored",
+      "verification": {
+        "structural": "not-run",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "quality",
+      "purpose": "Perform browser-based visual comparisons, screenshot baselines, and reviewable visual defect analysis.",
+      "description": "Perform browser-based visual comparisons, screenshot baselines, and reviewable visual defect analysis.",
+      "triggers": [
+        "task requires Frontend Visual Regression Testing"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "AI-Global-Skills",
+          "path": "Pasted text #1.txt",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-frontend-visual-regression-testing"
+      ],
+      "executionOrder": 70,
+      "canonical": true,
+      "path": "skills/Skill - 272 - Frontend Visual Regression Testing/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-accessibility-testing",
+      "name": "Skill - 276 - Frontend Accessibility Testing",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "authored",
+      "verification": {
+        "structural": "not-run",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "quality",
+      "purpose": "Validate keyboard, focus, semantics, contrast, ARIA, and assistive-technology limitations with scoped WCAG evidence.",
+      "description": "Validate keyboard, focus, semantics, contrast, ARIA, and assistive-technology limitations with scoped WCAG evidence.",
+      "triggers": [
+        "task requires Frontend Accessibility Testing"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "AI-Global-Skills",
+          "path": "Pasted text #1.txt",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-frontend-accessibility-testing"
+      ],
+      "executionOrder": 70,
+      "canonical": true,
+      "path": "skills/Skill - 276 - Frontend Accessibility Testing/SKILL.md"
+    },
+    {
+      "id": "skill-frontend-regression-quality-reporting",
+      "name": "Skill - 278 - Frontend Regression Quality Reporting",
+      "version": "1.2.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "quality",
+      "purpose": "Coordinate change impact, defect resolution verification, and evidence-based frontend QA reports.",
+      "description": "Coordinate change impact, defect resolution verification, and evidence-based frontend QA reports.",
+      "triggers": [
+        "task requires Frontend Regression Quality Reporting"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "AI-Global-Skills",
+          "path": "Pasted text #1.txt",
+          "reviewStatus": "unknown"
+        },
+        {
+          "repository": "TaigTodo-Angular",
+          "path": "docs/ui-qa/TAIGTODO_FRONTEND_UI_QA_REPORT.md",
+          "reviewStatus": "reviewed"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-frontend-regression-quality-reporting"
+      ],
+      "executionOrder": 70,
+      "canonical": true,
+      "path": "skills/Skill - 278 - Frontend Regression Quality Reporting/SKILL.md"
     },
     {
       "id": "project-artifact-and-evidence-manager",
@@ -9939,6 +10517,68 @@
       "canonical": true,
       "path": "skills/Skill - 124 - Workflow Failure & Recovery Manager/SKILL.md",
       "description": "Execute the evidence-based candidate contract for Workflow Failure & Recovery Manager."
+    },
+    {
+      "id": "skill-frontend-playwright-automation",
+      "name": "Skill - 275 - Frontend Playwright Automation",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "authored",
+      "verification": {
+        "structural": "not-run",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "automation",
+      "purpose": "Build and run maintainable Playwright browser automation with stable selectors and evidence capture.",
+      "description": "Build and run maintainable Playwright browser automation with stable selectors and evidence capture.",
+      "triggers": [
+        "task requires Frontend Playwright Automation"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "AI-Global-Skills",
+          "path": "Pasted text #1.txt",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-frontend-playwright-automation"
+      ],
+      "executionOrder": 120,
+      "canonical": true,
+      "path": "skills/Skill - 275 - Frontend Playwright Automation/SKILL.md"
     }
   ]
 }

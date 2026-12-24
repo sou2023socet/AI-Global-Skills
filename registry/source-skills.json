@@ -1588,6 +1588,106 @@
       "disposition": "promoted-to-canonical",
       "promotionStatus": "canonical",
       "canonicalSkillId": "skill-universal-project-structure-governance"
+    },
+    {
+      "id": "local-skill-frontend-ui-quality-testing",
+      "name": "Frontend UI Quality Testing",
+      "repository": "AI-Global-Skills",
+      "sourcePath": "Pasted text #1.txt",
+      "canonicalPath": "skills/Skill - 269 - Frontend UI Quality Testing/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-frontend-ui-quality-testing"
+    },
+    {
+      "id": "local-skill-frontend-screen-route-discovery",
+      "name": "Frontend Screen Route Discovery",
+      "repository": "AI-Global-Skills",
+      "sourcePath": "Pasted text #1.txt",
+      "canonicalPath": "skills/Skill - 270 - Frontend Screen Route Discovery/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-frontend-screen-route-discovery"
+    },
+    {
+      "id": "local-skill-frontend-test-case-generation",
+      "name": "Frontend Test Case Generation",
+      "repository": "AI-Global-Skills",
+      "sourcePath": "Pasted text #1.txt",
+      "canonicalPath": "skills/Skill - 271 - Frontend Test Case Generation/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-frontend-test-case-generation"
+    },
+    {
+      "id": "local-skill-frontend-visual-regression-testing",
+      "name": "Frontend Visual Regression Testing",
+      "repository": "AI-Global-Skills",
+      "sourcePath": "Pasted text #1.txt",
+      "canonicalPath": "skills/Skill - 272 - Frontend Visual Regression Testing/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-frontend-visual-regression-testing"
+    },
+    {
+      "id": "local-skill-frontend-responsive-device-testing",
+      "name": "Frontend Responsive Device Testing",
+      "repository": "AI-Global-Skills",
+      "sourcePath": "Pasted text #1.txt",
+      "canonicalPath": "skills/Skill - 273 - Frontend Responsive Device Testing/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-frontend-responsive-device-testing"
+    },
+    {
+      "id": "local-skill-frontend-functional-interaction-testing",
+      "name": "Frontend Functional Interaction Testing",
+      "repository": "AI-Global-Skills",
+      "sourcePath": "Pasted text #1.txt",
+      "canonicalPath": "skills/Skill - 274 - Frontend Functional Interaction Testing/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-frontend-functional-interaction-testing"
+    },
+    {
+      "id": "local-skill-frontend-playwright-automation",
+      "name": "Frontend Playwright Automation",
+      "repository": "AI-Global-Skills",
+      "sourcePath": "Pasted text #1.txt",
+      "canonicalPath": "skills/Skill - 275 - Frontend Playwright Automation/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-frontend-playwright-automation"
+    },
+    {
+      "id": "local-skill-frontend-accessibility-testing",
+      "name": "Frontend Accessibility Testing",
+      "repository": "AI-Global-Skills",
+      "sourcePath": "Pasted text #1.txt",
+      "canonicalPath": "skills/Skill - 276 - Frontend Accessibility Testing/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-frontend-accessibility-testing"
+    },
+    {
+      "id": "local-skill-frontend-runtime-stability-testing",
+      "name": "Frontend Runtime Stability Testing",
+      "repository": "AI-Global-Skills",
+      "sourcePath": "Pasted text #1.txt",
+      "canonicalPath": "skills/Skill - 277 - Frontend Runtime Stability Testing/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-frontend-runtime-stability-testing"
+    },
+    {
+      "id": "local-skill-frontend-regression-quality-reporting",
+      "name": "Frontend Regression Quality Reporting",
+      "repository": "AI-Global-Skills",
+      "sourcePath": "Pasted text #1.txt",
+      "canonicalPath": "skills/Skill - 278 - Frontend Regression Quality Reporting/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-frontend-regression-quality-reporting"
     }
   ]
 }

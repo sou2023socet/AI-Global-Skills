@@ -72,6 +72,12 @@
     "shared-environment-test-simulation",
     "test-account-provisioning",
     "unit-test-engineering",
+    "skill-frontend-ui-quality-testing",
+    "skill-frontend-screen-route-discovery",
+    "skill-frontend-test-case-generation",
+    "skill-frontend-responsive-device-testing",
+    "skill-frontend-functional-interaction-testing",
+    "skill-frontend-runtime-stability-testing",
     "email-smtp-and-otp-authentication",
     "frontend-authentication-and-route-protection",
     "automated-testing-engineer",
@@ -84,6 +90,9 @@
     "test-failure-and-root-cause-analyzer",
     "test-strategy-generator",
     "ui-ux-and-accessibility-tester",
+    "skill-frontend-visual-regression-testing",
+    "skill-frontend-accessibility-testing",
+    "skill-frontend-regression-quality-reporting",
     "project-artifact-and-evidence-manager",
     "project-context-completeness-auditor",
     "project-handover-and-session-recovery-agent",
@@ -125,7 +134,8 @@
     "parallel-agent-coordinator",
     "skill-selection-and-orchestration-engine",
     "task-queue-and-dependency-scheduler",
-    "workflow-failure-and-recovery-manager"
+    "workflow-failure-and-recovery-manager",
+    "skill-frontend-playwright-automation"
   ],
   "edges": [
     {

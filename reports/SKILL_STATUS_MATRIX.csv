@@ -68,6 +68,12 @@ CandidateId,SkillId,Name,LifecycleGroup,ExecutionOrder,Status,StructuralVerifica
 ,forms-inputs-and-validation-design,Skill - 067 - Forms Inputs And Validation Design,testing,50,structurally_validated,passed,not-run,not-run,skills\Skill - 067 - Forms Inputs And Validation Design\SKILL.md,promoted-source-skill
 ,frontend-forms-and-business-validation,Skill - 068 - Frontend Forms And Business Validation,testing,50,structurally_validated,passed,not-run,not-run,skills\Skill - 068 - Frontend Forms And Business Validation\SKILL.md,promoted-source-skill
 ,shared-environment-test-simulation,Skill - 069 - Shared Environment Test Simulation,testing,50,structurally_validated,passed,not-run,not-run,skills\Skill - 069 - Shared Environment Test Simulation\SKILL.md,promoted-source-skill
+,skill-frontend-functional-interaction-testing,Skill - 274 - Frontend Functional Interaction Testing,testing,50,structurally_validated,passed,not-run,not-run,skills\Skill - 274 - Frontend Functional Interaction Testing\SKILL.md,skill
+,skill-frontend-responsive-device-testing,Skill - 273 - Frontend Responsive Device Testing,testing,50,structurally_validated,passed,not-run,not-run,skills\Skill - 273 - Frontend Responsive Device Testing\SKILL.md,skill
+,skill-frontend-runtime-stability-testing,Skill - 277 - Frontend Runtime Stability Testing,testing,50,authored,not-run,not-run,not-run,skills\Skill - 277 - Frontend Runtime Stability Testing\SKILL.md,skill
+,skill-frontend-screen-route-discovery,Skill - 270 - Frontend Screen Route Discovery,testing,50,authored,not-run,not-run,not-run,skills\Skill - 270 - Frontend Screen Route Discovery\SKILL.md,skill
+,skill-frontend-test-case-generation,Skill - 271 - Frontend Test Case Generation,testing,50,authored,not-run,not-run,not-run,skills\Skill - 271 - Frontend Test Case Generation\SKILL.md,skill
+,skill-frontend-ui-quality-testing,Skill - 269 - Frontend UI Quality Testing,testing,50,structurally_validated,passed,not-run,not-run,skills\Skill - 269 - Frontend UI Quality Testing\SKILL.md,skill
 ,test-account-provisioning,Skill - 070 - Test Account Provisioning,testing,50,structurally_validated,passed,not-run,not-run,skills\Skill - 070 - Test Account Provisioning\SKILL.md,promoted-source-skill
 ,unit-test-engineering,Skill - 071 - Unit Test Engineering,testing,50,structurally_validated,passed,not-run,not-run,skills\Skill - 071 - Unit Test Engineering\SKILL.md,promoted-source-skill
 ,email-smtp-and-otp-authentication,Skill - 072 - Email Smtp And Otp Authentication,security,60,structurally_validated,passed,not-run,not-run,skills\Skill - 072 - Email Smtp And Otp Authentication\SKILL.md,promoted-source-skill
@@ -79,6 +85,9 @@ CandidateId,SkillId,Name,LifecycleGroup,ExecutionOrder,Status,StructuralVerifica
 40,regression-and-change-impact-analyzer,Skill - 078 - Regression & Change Impact Analyzer,quality,70,implemented,passed,not-run,not-run,skills\Skill - 078 - Regression & Change Impact Analyzer\SKILL.md,skill
 33,requirements-to-test-traceability,Skill - 079 - Requirements-to-Test Traceability,quality,70,implemented,passed,not-run,not-run,skills\Skill - 079 - Requirements-to-Test Traceability\SKILL.md,skill
 38,security-auditor,Skill - 080 - Security Auditor,quality,70,implemented,passed,not-run,not-run,skills\Skill - 080 - Security Auditor\SKILL.md,skill
+,skill-frontend-accessibility-testing,Skill - 276 - Frontend Accessibility Testing,quality,70,authored,not-run,not-run,not-run,skills\Skill - 276 - Frontend Accessibility Testing\SKILL.md,skill
+,skill-frontend-regression-quality-reporting,Skill - 278 - Frontend Regression Quality Reporting,quality,70,structurally_validated,passed,not-run,not-run,skills\Skill - 278 - Frontend Regression Quality Reporting\SKILL.md,skill
+,skill-frontend-visual-regression-testing,Skill - 272 - Frontend Visual Regression Testing,quality,70,authored,not-run,not-run,not-run,skills\Skill - 272 - Frontend Visual Regression Testing\SKILL.md,skill
 41,test-failure-and-root-cause-analyzer,Skill - 081 - Test Failure & Root-Cause Analyzer,quality,70,implemented,passed,not-run,not-run,skills\Skill - 081 - Test Failure & Root-Cause Analyzer\SKILL.md,skill
 34,test-strategy-generator,Skill - 082 - Test Strategy Generator,quality,70,implemented,passed,not-run,not-run,skills\Skill - 082 - Test Strategy Generator\SKILL.md,skill
 37,ui-ux-and-accessibility-tester,Skill - 083 - UI UX & Accessibility Tester,quality,70,implemented,passed,not-run,not-run,skills\Skill - 083 - UI UX & Accessibility Tester\SKILL.md,skill
@@ -121,6 +130,7 @@ CandidateId,SkillId,Name,LifecycleGroup,ExecutionOrder,Status,StructuralVerifica
 58,logs-audit-trail-and-reporting,"Skill - 119 - Logs, Audit Trail & Reporting",automation,120,implemented,passed,not-run,not-run,"skills\Skill - 119 - Logs, Audit Trail & Reporting\SKILL.md",skill
 51,mcp-integration-specialist,Skill - 120 - MCP Integration Specialist,automation,120,implemented,passed,not-run,not-run,skills\Skill - 120 - MCP Integration Specialist\SKILL.md,skill
 54,parallel-agent-coordinator,Skill - 121 - Parallel Agent Coordinator,automation,120,implemented,passed,not-run,not-run,skills\Skill - 121 - Parallel Agent Coordinator\SKILL.md,skill
+,skill-frontend-playwright-automation,Skill - 275 - Frontend Playwright Automation,automation,120,authored,not-run,not-run,not-run,skills\Skill - 275 - Frontend Playwright Automation\SKILL.md,skill
 53,skill-selection-and-orchestration-engine,Skill - 122 - Skill Selection & Orchestration Engine,automation,120,implemented,passed,not-run,not-run,skills\Skill - 122 - Skill Selection & Orchestration Engine\SKILL.md,skill
 55,task-queue-and-dependency-scheduler,Skill - 123 - Task Queue & Dependency Scheduler,automation,120,implemented,passed,not-run,not-run,skills\Skill - 123 - Task Queue & Dependency Scheduler\SKILL.md,skill
 56,workflow-failure-and-recovery-manager,Skill - 124 - Workflow Failure & Recovery Manager,automation,120,implemented,passed,not-run,not-run,skills\Skill - 124 - Workflow Failure & Recovery Manager\SKILL.md,skill
