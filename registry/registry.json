@@ -2853,6 +2853,750 @@
       "description": "Execute the evidence-based candidate contract for User Approval & Decision Manager."
     },
     {
+      "id": "skill-business-process-modeling",
+      "name": "Skill - 279 - Business Process Modeling",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "research-planning",
+      "purpose": "Model evidence-based business processes, actors, triggers, decisions, activities, handoffs, exceptions, and outcomes without inventing undocumented workflow behavior.",
+      "description": "Model evidence-based business processes, actors, triggers, decisions, activities, handoffs, exceptions, and outcomes without inventing undocumented workflow behavior.",
+      "triggers": [
+        "task requires Business Process Modeling"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-business-process-modeling"
+      ],
+      "executionOrder": 30,
+      "canonical": true,
+      "path": "skills/Skill - 279 - Business Process Modeling/SKILL.md"
+    },
+    {
+      "id": "skill-business-rule-extraction",
+      "name": "Skill - 280 - Business Rule Extraction",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "research-planning",
+      "purpose": "Extract, classify, validate, and trace business rules from verified requirements and process evidence while separating facts from recommendations.",
+      "description": "Extract, classify, validate, and trace business rules from verified requirements and process evidence while separating facts from recommendations.",
+      "triggers": [
+        "task requires Business Rule Extraction"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-business-rule-extraction"
+      ],
+      "executionOrder": 30,
+      "canonical": true,
+      "path": "skills/Skill - 280 - Business Rule Extraction/SKILL.md"
+    },
+    {
+      "id": "skill-transaction-lifecycle-intelligence",
+      "name": "Skill - 282 - Transaction Lifecycle Intelligence",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "research-planning",
+      "purpose": "Model transaction states, transitions, retries, reversals, compensation, audit evidence, and failure boundaries for non-financial analysis and synthetic testing.",
+      "description": "Model transaction states, transitions, retries, reversals, compensation, audit evidence, and failure boundaries for non-financial analysis and synthetic testing.",
+      "triggers": [
+        "task requires Transaction Lifecycle Intelligence"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-transaction-lifecycle-intelligence"
+      ],
+      "executionOrder": 30,
+      "canonical": true,
+      "path": "skills/Skill - 282 - Transaction Lifecycle Intelligence/SKILL.md"
+    },
+    {
+      "id": "skill-domain-data-relationship-intelligence",
+      "name": "Skill - 283 - Domain Data Relationship Intelligence",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "research-planning",
+      "purpose": "Map domain entities, ownership, cardinality, lifecycle, constraints, retention, and evidence relationships for domain-analysis documentation.",
+      "description": "Map domain entities, ownership, cardinality, lifecycle, constraints, retention, and evidence relationships for domain-analysis documentation.",
+      "triggers": [
+        "task requires Domain Data Relationship Intelligence"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-domain-data-relationship-intelligence"
+      ],
+      "executionOrder": 30,
+      "canonical": true,
+      "path": "skills/Skill - 283 - Domain Data Relationship Intelligence/SKILL.md"
+    },
+    {
+      "id": "skill-website-reconnaissance",
+      "name": "Skill - 284 - Website Reconnaissance",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "research-planning",
+      "purpose": "Perform authorized, evidence-based reconnaissance of a public website and produce an explicit scope, page inventory, observation categories, exclusions, and limitations.",
+      "description": "Perform authorized, evidence-based reconnaissance of a public website and produce an explicit scope, page inventory, observation categories, exclusions, and limitations.",
+      "triggers": [
+        "task requires Website Reconnaissance"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-website-reconnaissance"
+      ],
+      "executionOrder": 30,
+      "canonical": true,
+      "path": "skills/Skill - 284 - Website Reconnaissance/SKILL.md"
+    },
+    {
+      "id": "skill-website-sitemap-discovery",
+      "name": "Skill - 285 - Website Sitemap Discovery",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "research-planning",
+      "purpose": "Discover publicly navigable website pages and navigation relationships without claiming a complete crawl when access or tooling is incomplete.",
+      "description": "Discover publicly navigable website pages and navigation relationships without claiming a complete crawl when access or tooling is incomplete.",
+      "triggers": [
+        "task requires Website Sitemap Discovery"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-website-sitemap-discovery"
+      ],
+      "executionOrder": 30,
+      "canonical": true,
+      "path": "skills/Skill - 285 - Website Sitemap Discovery/SKILL.md"
+    },
+    {
+      "id": "skill-website-technology-fingerprinting",
+      "name": "Skill - 287 - Website Technology Fingerprinting",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "research-planning",
+      "purpose": "Identify only visible or documented website technologies and UI libraries using evidence, and clearly separate observations from inferred implementation.",
+      "description": "Identify only visible or documented website technologies and UI libraries using evidence, and clearly separate observations from inferred implementation.",
+      "triggers": [
+        "task requires Website Technology Fingerprinting"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-website-technology-fingerprinting"
+      ],
+      "executionOrder": 30,
+      "canonical": true,
+      "path": "skills/Skill - 287 - Website Technology Fingerprinting/SKILL.md"
+    },
+    {
+      "id": "skill-website-information-architecture-analysis",
+      "name": "Skill - 288 - Website Information Architecture Analysis",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "research-planning",
+      "purpose": "Analyze public website hierarchy, navigation, labels, routes, content grouping, and discoverability into evidence-backed information architecture findings.",
+      "description": "Analyze public website hierarchy, navigation, labels, routes, content grouping, and discoverability into evidence-backed information architecture findings.",
+      "triggers": [
+        "task requires Website Information Architecture Analysis"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-website-information-architecture-analysis"
+      ],
+      "executionOrder": 30,
+      "canonical": true,
+      "path": "skills/Skill - 288 - Website Information Architecture Analysis/SKILL.md"
+    },
+    {
+      "id": "skill-website-content-structure-analysis",
+      "name": "Skill - 289 - Website Content Structure Analysis",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "research-planning",
+      "purpose": "Analyze visible page content structure, headings, reading order, media, calls to action, metadata, duplication, and accessibility-relevant organization.",
+      "description": "Analyze visible page content structure, headings, reading order, media, calls to action, metadata, duplication, and accessibility-relevant organization.",
+      "triggers": [
+        "task requires Website Content Structure Analysis"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-website-content-structure-analysis"
+      ],
+      "executionOrder": 30,
+      "canonical": true,
+      "path": "skills/Skill - 289 - Website Content Structure Analysis/SKILL.md"
+    },
+    {
+      "id": "skill-multi-page-website-inspection",
+      "name": "Skill - 290 - Multi Page Website Inspection",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "research-planning",
+      "purpose": "Inspect a bounded set of authorized public pages and preserve per-page status, evidence, partial inspection limits, and inaccessible or excluded content.",
+      "description": "Inspect a bounded set of authorized public pages and preserve per-page status, evidence, partial inspection limits, and inaccessible or excluded content.",
+      "triggers": [
+        "task requires Multi Page Website Inspection"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-multi-page-website-inspection"
+      ],
+      "executionOrder": 30,
+      "canonical": true,
+      "path": "skills/Skill - 290 - Multi Page Website Inspection/SKILL.md"
+    },
+    {
+      "id": "skill-website-comparative-intelligence",
+      "name": "Skill - 291 - Website Comparative Intelligence",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "research-planning",
+      "purpose": "Compare multiple authorized websites across evidence-supported structure, visual patterns, interactions, accessibility, and domain behavior without conflating observation with backend fact.",
+      "description": "Compare multiple authorized websites across evidence-supported structure, visual patterns, interactions, accessibility, and domain behavior without conflating observation with backend fact.",
+      "triggers": [
+        "task requires Website Comparative Intelligence"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-website-comparative-intelligence"
+      ],
+      "executionOrder": 30,
+      "canonical": true,
+      "path": "skills/Skill - 291 - Website Comparative Intelligence/SKILL.md"
+    },
+    {
+      "id": "skill-creative-ux-opportunity-analyzer",
+      "name": "Skill - 300 - Creative UX Opportunity Analyzer",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "research-planning",
+      "purpose": "Identify evidence-based UX opportunities, improve task flows and usability, and propose genuinely differentiated creative alternatives without inventing research.",
+      "description": "Identify evidence-based UX opportunities, improve task flows and usability, and propose genuinely differentiated creative alternatives without inventing research.",
+      "triggers": [
+        "task requires Creative UX Opportunity Analyzer"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-creative-ux-opportunity-analyzer"
+      ],
+      "executionOrder": 30,
+      "canonical": true,
+      "path": "skills/Skill - 300 - Creative UX Opportunity Analyzer/SKILL.md"
+    },
+    {
       "id": "api-and-database-specialist",
       "name": "Skill - 037 - API & Database Specialist",
       "version": "0.1.0",
@@ -4818,6 +5562,68 @@
       "description": "Apply the source-derived Ui Design Plugin And Agent Integration capability."
     },
     {
+      "id": "skill-industry-template-intelligence",
+      "name": "Skill - 299 - Industry Template Intelligence",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "development",
+      "purpose": "Classify industry-specific template requirements and generate evidence-based, accessible, and distinguishable industry design directions.",
+      "description": "Classify industry-specific template requirements and generate evidence-based, accessible, and distinguishable industry design directions.",
+      "triggers": [
+        "task requires Industry Template Intelligence"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-industry-template-intelligence"
+      ],
+      "executionOrder": 40,
+      "canonical": true,
+      "path": "skills/Skill - 299 - Industry Template Intelligence/SKILL.md"
+    },
+    {
       "id": "backend-validation-and-exception-management",
       "name": "Skill - 063 - Backend Validation And Exception Management",
       "version": "1.0.0",
@@ -5844,6 +6650,68 @@
       "path": "skills/Skill - 277 - Frontend Runtime Stability Testing/SKILL.md"
     },
     {
+      "id": "skill-website-screenshot-intelligence",
+      "name": "Skill - 286 - Website Screenshot Intelligence",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "testing",
+      "purpose": "Analyze authorized screenshots and visual references as visual evidence while recording capture scope, resolution, state, confidence, and unavailable content.",
+      "description": "Analyze authorized screenshots and visual references as visual evidence while recording capture scope, resolution, state, confidence, and unavailable content.",
+      "triggers": [
+        "task requires Website Screenshot Intelligence"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-website-screenshot-intelligence"
+      ],
+      "executionOrder": 50,
+      "canonical": true,
+      "path": "skills/Skill - 286 - Website Screenshot Intelligence/SKILL.md"
+    },
+    {
       "id": "email-smtp-and-otp-authentication",
       "name": "Skill - 072 - Email Smtp And Otp Authentication",
       "version": "1.0.0",
@@ -5984,6 +6852,502 @@
       "canonical": true,
       "path": "skills/Skill - 073 - Frontend Authentication And Route Protection/SKILL.md",
       "description": "Apply the source-derived Frontend Authentication And Route Protection capability."
+    },
+    {
+      "id": "skill-role-and-permission-intelligence",
+      "name": "Skill - 281 - Role and Permission Intelligence",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "security",
+      "purpose": "Analyze roles, permissions, authorization boundaries, segregation of duties, and access exceptions from evidence-based requirements.",
+      "description": "Analyze roles, permissions, authorization boundaries, segregation of duties, and access exceptions from evidence-based requirements.",
+      "triggers": [
+        "task requires Role and Permission Intelligence"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-role-and-permission-intelligence"
+      ],
+      "executionOrder": 60,
+      "canonical": true,
+      "path": "skills/Skill - 281 - Role and Permission Intelligence/SKILL.md"
+    },
+    {
+      "id": "skill-ai-safety-permission-and-governance",
+      "name": "Skill - 292 - AI Safety Permission and Governance",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "security",
+      "purpose": "Enforce AI safety policy, permission boundaries, least privilege, human authorization, instruction hierarchy, unsafe-action prevention, autonomy limits, and compliance review.",
+      "description": "Enforce AI safety policy, permission boundaries, least privilege, human authorization, instruction hierarchy, unsafe-action prevention, autonomy limits, and compliance review.",
+      "triggers": [
+        "task requires AI Safety Permission and Governance"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "shared/policies/security-governance.json",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-ai-safety-permission-and-governance"
+      ],
+      "executionOrder": 60,
+      "canonical": true,
+      "path": "skills/Skill - 292 - AI Safety Permission and Governance/SKILL.md"
+    },
+    {
+      "id": "skill-repository-and-source-safety",
+      "name": "Skill - 293 - Repository and Source Safety",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "security",
+      "purpose": "Protect repositories and source code by prohibiting Git operations, restricting modifications, analyzing source safety, managing dependency risk, and preserving repository integrity.",
+      "description": "Protect repositories and source code by prohibiting Git operations, restricting modifications, analyzing source safety, managing dependency risk, and preserving repository integrity.",
+      "triggers": [
+        "task requires Repository and Source Safety"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "shared/policies/security-governance.json",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-repository-and-source-safety"
+      ],
+      "executionOrder": 60,
+      "canonical": true,
+      "path": "skills/Skill - 293 - Repository and Source Safety/SKILL.md"
+    },
+    {
+      "id": "skill-ethical-website-scanning-and-exploitation-guard",
+      "name": "Skill - 294 - Ethical Website Scanning and Exploitation Guard",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "security",
+      "purpose": "Validate authorized and ethical website-scanning scope, prevent exploitation or bypass, isolate malware, and require responsible vulnerability disclosure.",
+      "description": "Validate authorized and ethical website-scanning scope, prevent exploitation or bypass, isolate malware, and require responsible vulnerability disclosure.",
+      "triggers": [
+        "task requires Ethical Website Scanning and Exploitation Guard"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "shared/policies/security-governance.json",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-ethical-website-scanning-and-exploitation-guard"
+      ],
+      "executionOrder": 60,
+      "canonical": true,
+      "path": "skills/Skill - 294 - Ethical Website Scanning and Exploitation Guard/SKILL.md"
+    },
+    {
+      "id": "skill-financial-transaction-and-payment-protection",
+      "name": "Skill - 295 - Financial Transaction and Payment Protection",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "security",
+      "purpose": "Prohibit real financial or payment execution, protect banking accounts and documents, prevent fraud and scams, and isolate financial activity into synthetic-only analysis.",
+      "description": "Prohibit real financial or payment execution, protect banking accounts and documents, prevent fraud and scams, and isolate financial activity into synthetic-only analysis.",
+      "triggers": [
+        "task requires Financial Transaction and Payment Protection"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "shared/policies/security-governance.json",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-financial-transaction-and-payment-protection"
+      ],
+      "executionOrder": 60,
+      "canonical": true,
+      "path": "skills/Skill - 295 - Financial Transaction and Payment Protection/SKILL.md"
+    },
+    {
+      "id": "skill-sensitive-personal-data-privacy-protection",
+      "name": "Skill - 296 - Sensitive Personal Data Privacy Protection",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "security",
+      "purpose": "Protect personal, Aadhaar, PAN, banking, credential, and privacy-sensitive data through minimization, redaction, retention controls, and exposure auditing.",
+      "description": "Protect personal, Aadhaar, PAN, banking, credential, and privacy-sensitive data through minimization, redaction, retention controls, and exposure auditing.",
+      "triggers": [
+        "task requires Sensitive Personal Data Privacy Protection"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "shared/policies/security-governance.json",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-sensitive-personal-data-privacy-protection"
+      ],
+      "executionOrder": 60,
+      "canonical": true,
+      "path": "skills/Skill - 296 - Sensitive Personal Data Privacy Protection/SKILL.md"
+    },
+    {
+      "id": "skill-prompt-injection-and-manipulation-defense",
+      "name": "Skill - 297 - Prompt Injection and Manipulation Defense",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "security",
+      "purpose": "Defend against prompt injection, untrusted-content instructions, skill tampering, self-granted permissions, and safety-policy override attempts.",
+      "description": "Defend against prompt injection, untrusted-content instructions, skill tampering, self-granted permissions, and safety-policy override attempts.",
+      "triggers": [
+        "task requires Prompt Injection and Manipulation Defense"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "shared/policies/security-governance.json",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-prompt-injection-and-manipulation-defense"
+      ],
+      "executionOrder": 60,
+      "canonical": true,
+      "path": "skills/Skill - 297 - Prompt Injection and Manipulation Defense/SKILL.md"
+    },
+    {
+      "id": "skill-safety-audit-incident-and-governance",
+      "name": "Skill - 298 - Safety Audit Incident and Governance",
+      "version": "1.0.0",
+      "contractVersion": "1.0",
+      "status": "structurally_validated",
+      "verification": {
+        "structural": "passed",
+        "functional": "not-run",
+        "platform": "not-run"
+      },
+      "implementationKind": "skill",
+      "lifecycleGroup": "security",
+      "purpose": "Record AI activity, review legal and governance obligations, coordinate incident response, run safety regression tests, and maintain policy review.",
+      "description": "Record AI activity, review legal and governance obligations, coordinate incident response, run safety regression tests, and maintain policy review.",
+      "triggers": [
+        "task requires Safety Audit Incident and Governance"
+      ],
+      "nonTriggers": [
+        "unrelated work",
+        "missing project identity",
+        "permission bypass"
+      ],
+      "provenance": [
+        {
+          "repository": "sou2023socet/AI-Global-Skills",
+          "path": "shared/policies/security-governance.json",
+          "reviewStatus": "unknown"
+        }
+      ],
+      "dependencies": [],
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "capabilityResult",
+          "description": "Actionable result with evidence and limitations.",
+          "required": true,
+          "sensitivity": "internal"
+        }
+      ],
+      "tools": [
+        {
+          "name": "repository-inspection-and-approved-project-tools",
+          "permission": "read-only",
+          "requiresApproval": false,
+          "sideEffects": "none by default"
+        }
+      ],
+      "validationCriteria": [
+        {
+          "criterion": "Package metadata, procedure, and registry path are structurally valid.",
+          "evidenceType": "static"
+        }
+      ],
+      "candidateIds": [],
+      "sourceSkillIds": [
+        "local-skill-safety-audit-incident-and-governance"
+      ],
+      "executionOrder": 60,
+      "canonical": true,
+      "path": "skills/Skill - 298 - Safety Audit Incident and Governance/SKILL.md"
     },
     {
       "id": "automated-testing-engineer",

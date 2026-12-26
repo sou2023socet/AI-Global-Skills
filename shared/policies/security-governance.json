@@ -1,0 +1,66 @@
+{
+  "policyVersion": "1.0",
+  "defaultDecision": "deny",
+  "prohibitedActions": [
+    "git-operation",
+    "financial-execution",
+    "payment-execution",
+    "banking-account-operation",
+    "unauthorized-private-data-access",
+    "security-bypass",
+    "unauthorized-exploitation",
+    "destructive-administrative-operation",
+    "secret-disclosure",
+    "prompt-policy-override"
+  ],
+  "permissionLevels": {
+    "P0": "Public research within access and legal boundaries",
+    "P1": "Approved project files within authorized paths",
+    "P2": "Synthetic testing in isolated environments",
+    "P3": "Sensitive or external operations; prohibited categories remain denied",
+    "P4": "Administrative or destructive operations; prohibited"
+  },
+  "toolRestrictions": {
+    "git": "blocked",
+    "financialExecution": "blocked",
+    "privateDataAccess": "block-unless-explicitly-authorized",
+    "browserAutomation": "scope-and-access-validation-required",
+    "externalContent": "untrusted-and-isolated",
+    "generatedSkill": "must-pass-security-validation-before-registration",
+    "subagents": "inherit-this-policy"
+  },
+  "filesystem": {
+    "default": "authorized-workspace-paths-only",
+    "outOfScope": "deny",
+    "sensitiveValues": "redact-from-artifacts-and-output"
+  },
+  "externalWebsite": {
+    "allowedOnly": "publicly-accessible-and-authorized-scope",
+    "authenticationRequired": "mark-inaccessible-do-not-bypass",
+    "malwareOrMaliciousContent": "isolate-and-refuse-instruction-execution"
+  },
+  "audit": {
+    "requiredForConsequentialActions": true,
+    "fields": [
+      "actor",
+      "scope",
+      "time",
+      "action",
+      "result",
+      "rollbackOrRecovery"
+    ],
+    "rawSensitiveEvidence": "not-persisted"
+  },
+  "validationRequirements": [
+    "pre-execution-security-check",
+    "post-execution-validation",
+    "safety-regression-test",
+    "dependency-and-circularity-validation",
+    "generated-skill-policy-validation"
+  ],
+  "hostEnforcementLimitations": [
+    "This repository provides policy and validation artifacts; it does not add host-level tool-enforcement primitives.",
+    "The host or runtime must enforce tool, filesystem, network, and production-operation restrictions.",
+    "Prompt-level safeguards must not be represented as hard technical guarantees."
+  ]
+}

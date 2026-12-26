@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "description": "Authoritative ordered index of active canonical capabilities.",
-  "skillCount": 135,
-  "sourceSkillCount": 154,
+  "skillCount": 157,
+  "sourceSkillCount": 176,
   "skills": [
     {
       "id": "advanced-inputs-and-data-formatting",
@@ -449,6 +449,138 @@
       "path": "skills/Skill - 036 - User Approval & Decision Manager/SKILL.md"
     },
     {
+      "id": "skill-business-process-modeling",
+      "name": "Skill - 279 - Business Process Modeling",
+      "lifecycleGroup": "research-planning",
+      "executionOrder": 30,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 279 - Business Process Modeling/SKILL.md"
+    },
+    {
+      "id": "skill-business-rule-extraction",
+      "name": "Skill - 280 - Business Rule Extraction",
+      "lifecycleGroup": "research-planning",
+      "executionOrder": 30,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 280 - Business Rule Extraction/SKILL.md"
+    },
+    {
+      "id": "skill-transaction-lifecycle-intelligence",
+      "name": "Skill - 282 - Transaction Lifecycle Intelligence",
+      "lifecycleGroup": "research-planning",
+      "executionOrder": 30,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 282 - Transaction Lifecycle Intelligence/SKILL.md"
+    },
+    {
+      "id": "skill-domain-data-relationship-intelligence",
+      "name": "Skill - 283 - Domain Data Relationship Intelligence",
+      "lifecycleGroup": "research-planning",
+      "executionOrder": 30,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 283 - Domain Data Relationship Intelligence/SKILL.md"
+    },
+    {
+      "id": "skill-website-reconnaissance",
+      "name": "Skill - 284 - Website Reconnaissance",
+      "lifecycleGroup": "research-planning",
+      "executionOrder": 30,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 284 - Website Reconnaissance/SKILL.md"
+    },
+    {
+      "id": "skill-website-sitemap-discovery",
+      "name": "Skill - 285 - Website Sitemap Discovery",
+      "lifecycleGroup": "research-planning",
+      "executionOrder": 30,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 285 - Website Sitemap Discovery/SKILL.md"
+    },
+    {
+      "id": "skill-website-technology-fingerprinting",
+      "name": "Skill - 287 - Website Technology Fingerprinting",
+      "lifecycleGroup": "research-planning",
+      "executionOrder": 30,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 287 - Website Technology Fingerprinting/SKILL.md"
+    },
+    {
+      "id": "skill-website-information-architecture-analysis",
+      "name": "Skill - 288 - Website Information Architecture Analysis",
+      "lifecycleGroup": "research-planning",
+      "executionOrder": 30,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 288 - Website Information Architecture Analysis/SKILL.md"
+    },
+    {
+      "id": "skill-website-content-structure-analysis",
+      "name": "Skill - 289 - Website Content Structure Analysis",
+      "lifecycleGroup": "research-planning",
+      "executionOrder": 30,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 289 - Website Content Structure Analysis/SKILL.md"
+    },
+    {
+      "id": "skill-multi-page-website-inspection",
+      "name": "Skill - 290 - Multi Page Website Inspection",
+      "lifecycleGroup": "research-planning",
+      "executionOrder": 30,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 290 - Multi Page Website Inspection/SKILL.md"
+    },
+    {
+      "id": "skill-website-comparative-intelligence",
+      "name": "Skill - 291 - Website Comparative Intelligence",
+      "lifecycleGroup": "research-planning",
+      "executionOrder": 30,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 291 - Website Comparative Intelligence/SKILL.md"
+    },
+    {
+      "id": "skill-creative-ux-opportunity-analyzer",
+      "name": "Skill - 300 - Creative UX Opportunity Analyzer",
+      "lifecycleGroup": "research-planning",
+      "executionOrder": 30,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 300 - Creative UX Opportunity Analyzer/SKILL.md"
+    },
+    {
       "id": "api-and-database-specialist",
       "name": "Skill - 037 - API & Database Specialist",
       "lifecycleGroup": "development",
@@ -751,6 +883,17 @@
       "path": "skills/Skill - 062 - Ui Design Plugin And Agent Integration/SKILL.md"
     },
     {
+      "id": "skill-industry-template-intelligence",
+      "name": "Skill - 299 - Industry Template Intelligence",
+      "lifecycleGroup": "development",
+      "executionOrder": 40,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 299 - Industry Template Intelligence/SKILL.md"
+    },
+    {
       "id": "backend-validation-and-exception-management",
       "name": "Skill - 063 - Backend Validation And Exception Management",
       "lifecycleGroup": "testing",
@@ -916,6 +1059,17 @@
       "path": "skills/Skill - 277 - Frontend Runtime Stability Testing/SKILL.md"
     },
     {
+      "id": "skill-website-screenshot-intelligence",
+      "name": "Skill - 286 - Website Screenshot Intelligence",
+      "lifecycleGroup": "testing",
+      "executionOrder": 50,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 286 - Website Screenshot Intelligence/SKILL.md"
+    },
+    {
       "id": "email-smtp-and-otp-authentication",
       "name": "Skill - 072 - Email Smtp And Otp Authentication",
       "lifecycleGroup": "security",
@@ -936,6 +1090,94 @@
       "dependencies": [],
       "status": "structurally_validated",
       "path": "skills/Skill - 073 - Frontend Authentication And Route Protection/SKILL.md"
+    },
+    {
+      "id": "skill-role-and-permission-intelligence",
+      "name": "Skill - 281 - Role and Permission Intelligence",
+      "lifecycleGroup": "security",
+      "executionOrder": 60,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 281 - Role and Permission Intelligence/SKILL.md"
+    },
+    {
+      "id": "skill-ai-safety-permission-and-governance",
+      "name": "Skill - 292 - AI Safety Permission and Governance",
+      "lifecycleGroup": "security",
+      "executionOrder": 60,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 292 - AI Safety Permission and Governance/SKILL.md"
+    },
+    {
+      "id": "skill-repository-and-source-safety",
+      "name": "Skill - 293 - Repository and Source Safety",
+      "lifecycleGroup": "security",
+      "executionOrder": 60,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 293 - Repository and Source Safety/SKILL.md"
+    },
+    {
+      "id": "skill-ethical-website-scanning-and-exploitation-guard",
+      "name": "Skill - 294 - Ethical Website Scanning and Exploitation Guard",
+      "lifecycleGroup": "security",
+      "executionOrder": 60,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 294 - Ethical Website Scanning and Exploitation Guard/SKILL.md"
+    },
+    {
+      "id": "skill-financial-transaction-and-payment-protection",
+      "name": "Skill - 295 - Financial Transaction and Payment Protection",
+      "lifecycleGroup": "security",
+      "executionOrder": 60,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 295 - Financial Transaction and Payment Protection/SKILL.md"
+    },
+    {
+      "id": "skill-sensitive-personal-data-privacy-protection",
+      "name": "Skill - 296 - Sensitive Personal Data Privacy Protection",
+      "lifecycleGroup": "security",
+      "executionOrder": 60,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 296 - Sensitive Personal Data Privacy Protection/SKILL.md"
+    },
+    {
+      "id": "skill-prompt-injection-and-manipulation-defense",
+      "name": "Skill - 297 - Prompt Injection and Manipulation Defense",
+      "lifecycleGroup": "security",
+      "executionOrder": 60,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 297 - Prompt Injection and Manipulation Defense/SKILL.md"
+    },
+    {
+      "id": "skill-safety-audit-incident-and-governance",
+      "name": "Skill - 298 - Safety Audit Incident and Governance",
+      "lifecycleGroup": "security",
+      "executionOrder": 60,
+      "candidateIds": [],
+      "sourceSkillCount": 1,
+      "dependencies": [],
+      "status": "structurally_validated",
+      "path": "skills/Skill - 298 - Safety Audit Incident and Governance/SKILL.md"
     },
     {
       "id": "automated-testing-engineer",

@@ -1688,6 +1688,226 @@
       "disposition": "promoted-to-canonical",
       "promotionStatus": "canonical",
       "canonicalSkillId": "skill-frontend-regression-quality-reporting"
+    },
+    {
+      "id": "local-skill-business-process-modeling",
+      "name": "Business Process Modeling",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 279 - Business Process Modeling/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-business-process-modeling"
+    },
+    {
+      "id": "local-skill-business-rule-extraction",
+      "name": "Business Rule Extraction",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 280 - Business Rule Extraction/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-business-rule-extraction"
+    },
+    {
+      "id": "local-skill-role-and-permission-intelligence",
+      "name": "Role and Permission Intelligence",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 281 - Role and Permission Intelligence/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-role-and-permission-intelligence"
+    },
+    {
+      "id": "local-skill-transaction-lifecycle-intelligence",
+      "name": "Transaction Lifecycle Intelligence",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 282 - Transaction Lifecycle Intelligence/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-transaction-lifecycle-intelligence"
+    },
+    {
+      "id": "local-skill-domain-data-relationship-intelligence",
+      "name": "Domain Data Relationship Intelligence",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 283 - Domain Data Relationship Intelligence/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-domain-data-relationship-intelligence"
+    },
+    {
+      "id": "local-skill-website-reconnaissance",
+      "name": "Website Reconnaissance",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 284 - Website Reconnaissance/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-website-reconnaissance"
+    },
+    {
+      "id": "local-skill-website-sitemap-discovery",
+      "name": "Website Sitemap Discovery",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 285 - Website Sitemap Discovery/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-website-sitemap-discovery"
+    },
+    {
+      "id": "local-skill-website-screenshot-intelligence",
+      "name": "Website Screenshot Intelligence",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 286 - Website Screenshot Intelligence/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-website-screenshot-intelligence"
+    },
+    {
+      "id": "local-skill-website-technology-fingerprinting",
+      "name": "Website Technology Fingerprinting",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 287 - Website Technology Fingerprinting/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-website-technology-fingerprinting"
+    },
+    {
+      "id": "local-skill-website-information-architecture-analysis",
+      "name": "Website Information Architecture Analysis",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 288 - Website Information Architecture Analysis/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-website-information-architecture-analysis"
+    },
+    {
+      "id": "local-skill-website-content-structure-analysis",
+      "name": "Website Content Structure Analysis",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 289 - Website Content Structure Analysis/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-website-content-structure-analysis"
+    },
+    {
+      "id": "local-skill-multi-page-website-inspection",
+      "name": "Multi Page Website Inspection",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 290 - Multi Page Website Inspection/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-multi-page-website-inspection"
+    },
+    {
+      "id": "local-skill-website-comparative-intelligence",
+      "name": "Website Comparative Intelligence",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 291 - Website Comparative Intelligence/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-website-comparative-intelligence"
+    },
+    {
+      "id": "local-skill-ai-safety-permission-and-governance",
+      "name": "AI Safety Permission and Governance",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "shared/policies/security-governance.json",
+      "canonicalPath": "skills/Skill - 292 - AI Safety Permission and Governance/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-ai-safety-permission-and-governance"
+    },
+    {
+      "id": "local-skill-repository-and-source-safety",
+      "name": "Repository and Source Safety",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "shared/policies/security-governance.json",
+      "canonicalPath": "skills/Skill - 293 - Repository and Source Safety/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-repository-and-source-safety"
+    },
+    {
+      "id": "local-skill-ethical-website-scanning-and-exploitation-guard",
+      "name": "Ethical Website Scanning and Exploitation Guard",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "shared/policies/security-governance.json",
+      "canonicalPath": "skills/Skill - 294 - Ethical Website Scanning and Exploitation Guard/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-ethical-website-scanning-and-exploitation-guard"
+    },
+    {
+      "id": "local-skill-financial-transaction-and-payment-protection",
+      "name": "Financial Transaction and Payment Protection",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "shared/policies/security-governance.json",
+      "canonicalPath": "skills/Skill - 295 - Financial Transaction and Payment Protection/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-financial-transaction-and-payment-protection"
+    },
+    {
+      "id": "local-skill-sensitive-personal-data-privacy-protection",
+      "name": "Sensitive Personal Data Privacy Protection",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "shared/policies/security-governance.json",
+      "canonicalPath": "skills/Skill - 296 - Sensitive Personal Data Privacy Protection/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-sensitive-personal-data-privacy-protection"
+    },
+    {
+      "id": "local-skill-prompt-injection-and-manipulation-defense",
+      "name": "Prompt Injection and Manipulation Defense",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "shared/policies/security-governance.json",
+      "canonicalPath": "skills/Skill - 297 - Prompt Injection and Manipulation Defense/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-prompt-injection-and-manipulation-defense"
+    },
+    {
+      "id": "local-skill-safety-audit-incident-and-governance",
+      "name": "Safety Audit Incident and Governance",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "shared/policies/security-governance.json",
+      "canonicalPath": "skills/Skill - 298 - Safety Audit Incident and Governance/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-safety-audit-incident-and-governance"
+    },
+    {
+      "id": "local-skill-industry-template-intelligence",
+      "name": "Industry Template Intelligence",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 299 - Industry Template Intelligence/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-industry-template-intelligence"
+    },
+    {
+      "id": "local-skill-creative-ux-opportunity-analyzer",
+      "name": "Creative UX Opportunity Analyzer",
+      "repository": "sou2023socet/AI-Global-Skills",
+      "sourcePath": "docs/website-domain-intelligence/CAPABILITY_COVERAGE_MATRIX.csv",
+      "canonicalPath": "skills/Skill - 300 - Creative UX Opportunity Analyzer/SKILL.md",
+      "disposition": "promoted-to-canonical",
+      "promotionStatus": "canonical",
+      "canonicalSkillId": "skill-creative-ux-opportunity-analyzer"
     }
   ]
 }

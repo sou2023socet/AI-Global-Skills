@@ -23,7 +23,7 @@ class RegistryContractTests(unittest.TestCase):
     def test_every_registered_skill_has_instruction_file(self):
         registry = json.loads((ROOT / "registry" / "registry.json").read_text(encoding="utf-8-sig"))
         for record in registry["skills"]:
-            skill_file = ROOT / "skills" / record["id"] / "SKILL.md"
+            skill_file = ROOT / record["path"]
             self.assertTrue(skill_file.is_file(), record["id"])
             content = skill_file.read_text(encoding="utf-8")
             for section in ("## Purpose", "## Activation", "## Required procedure"):
@@ -60,7 +60,7 @@ class RegistryContractTests(unittest.TestCase):
         for record in source["skills"]:
             self.assertTrue(record["canonicalSkillId"])
             self.assertTrue(
-                (ROOT / "skills" / record["canonicalSkillId"] / "SKILL.md").is_file()
+                (ROOT / record["canonicalPath"]).is_file()
             )
 
 
